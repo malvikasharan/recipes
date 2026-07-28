@@ -4,7 +4,7 @@
 * Lime
 * Cilantro
 * Salt
-* Tomato
+* Onion
 
 ## Recipe
 
