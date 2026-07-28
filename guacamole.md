@@ -8,4 +8,6 @@
 
 ## Recipe
 
-Mask them together!
+Mix them together!
+
+Garnish with cilantro and enjoy.
